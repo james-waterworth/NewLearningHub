@@ -1,13 +1,16 @@
 function initHomePage() {
   const upcomingList = document.getElementById("upcomingList");
-  if (!upcomingList) {
-    throw new Error("Upcoming courses list markup is missing.");
+  const upcomingPagination = document.getElementById("upcoming-pagination");
+  const previousButton = document.getElementById("upcoming-previous");
+  const nextButton = document.getElementById("upcoming-next");
+  if (!upcomingList || !upcomingPagination || !previousButton || !nextButton) {
+    throw new Error("Upcoming courses navigation markup is missing.");
   }
 
-  loadUpcomingCourses(upcomingList);
+  loadUpcomingCourses(upcomingList, upcomingPagination, previousButton, nextButton);
 }
 
-async function loadUpcomingCourses(container) {
+async function loadUpcomingCourses(container, pagination, previousButton, nextButton) {
   try {
     const response = await fetch("data/courses.json");
     if (!response.ok) {
@@ -36,12 +39,70 @@ async function loadUpcomingCourses(container) {
       return;
     }
 
-    const list = document.createElement("ul");
-    list.className = "learning-list";
-    upcomingCourses.forEach((course) => list.append(renderUpcomingCourse(course)));
-    container.replaceChildren(list);
+    const card = container.closest(".deadline");
+    const primaryContent = document.querySelector(".home-primary");
+    if (!card || !primaryContent) {
+      throw new Error("Upcoming courses card layout is missing.");
+    }
+
+    let currentPage = 0;
+    let pages = [upcomingCourses];
+
+    function renderUpcomingCourses() {
+      currentPage = Math.min(currentPage, pages.length - 1);
+      const list = document.createElement("ul");
+      list.className = "learning-list";
+      pages[currentPage].forEach((course) => list.append(renderUpcomingCourse(course)));
+      container.replaceChildren(list);
+      pagination.hidden = pages.length <= 1;
+      previousButton.disabled = currentPage === 0;
+      nextButton.disabled = currentPage === pages.length - 1;
+    }
+
+    function updateUpcomingPages() {
+      if (window.matchMedia("(max-width: 760px)").matches) {
+        card.style.height = "";
+        pages = [upcomingCourses];
+        renderUpcomingCourses();
+        return;
+      }
+
+      card.style.height = `${primaryContent.getBoundingClientRect().height}px`;
+      pagination.hidden = upcomingCourses.length <= 1;
+
+      pages = [];
+      for (let startIndex = 0; startIndex < upcomingCourses.length;) {
+        const measurementList = document.createElement("ul");
+        measurementList.className = "learning-list";
+        upcomingCourses
+          .slice(startIndex)
+          .forEach((course) => measurementList.append(renderUpcomingCourse(course)));
+        container.replaceChildren(measurementList);
+
+        const containerBottom = container.getBoundingClientRect().bottom;
+        const fittingCourses = [...measurementList.children].filter(
+          (item) => item.getBoundingClientRect().bottom <= containerBottom + 1,
+        ).length;
+        const pageSize = Math.max(1, fittingCourses);
+        pages.push(upcomingCourses.slice(startIndex, startIndex + pageSize));
+        startIndex += pageSize;
+      }
+      renderUpcomingCourses();
+    }
+
+    previousButton.addEventListener("click", () => {
+      currentPage -= 1;
+      renderUpcomingCourses();
+    });
+    nextButton.addEventListener("click", () => {
+      currentPage += 1;
+      renderUpcomingCourses();
+    });
+    updateUpcomingPages();
+    window.addEventListener("resize", updateUpcomingPages);
   } catch (error) {
     console.error("Unable to load upcoming courses.", error);
+    pagination.hidden = true;
     container.replaceChildren(
       createUpcomingMessage("Upcoming courses could not be loaded. Please try again later."),
     );

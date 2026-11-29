@@ -12,11 +12,71 @@
       "courseType": "Online"
     },
     {
+      "id": "C031",
+      "itemType": "Course",
+      "date": "2026-12-02",
+      "name": "Fire Warden Training",
+      "description": "Prepares nominated staff to lead evacuations, check areas and coordinate with the fire service.",
+      "topic": "Health and Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "V007",
+      "itemType": "Video",
+      "date": "2026-12-02",
+      "name": "Using Personal Protective Equipment Correctly",
+      "description": "Step-by-step demonstration of putting on and taking off PPE safely in clinical settings.",
+      "topic": "Infection Control",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
       "id": "C001",
       "itemType": "Course",
       "date": "2026-12-03",
       "name": "Basic Life Support (BLS) Refresher",
       "description": "Hands-on refresher covering adult and paediatric basic life support, including CPR and use of an AED.",
+      "topic": "Resuscitation",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "Q014",
+      "itemType": "Quality Improvement",
+      "date": "2026-12-03",
+      "name": "Improving Early Warning Score Escalation on Night Shifts",
+      "description": "Project testing prompts and huddles to improve timely escalation of deteriorating patients overnight.",
+      "topic": "Clinical Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "C013",
+      "itemType": "Course",
+      "date": "2026-12-04",
+      "name": "Equality, Diversity and Inclusion Essentials",
+      "description": "Explores unconscious bias, protected characteristics and building an inclusive workplace culture.",
+      "topic": "Equality, Diversity and Inclusion",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "V017",
+      "itemType": "Video",
+      "date": "2026-12-04",
+      "name": "Understanding Delirium: Spot It Early",
+      "description": "Short case-based video on recognising delirium, its common causes and first-line responses.",
+      "topic": "Clinical Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C014",
+      "itemType": "Course",
+      "date": "2026-12-07",
+      "name": "Intermediate Life Support (ILS)",
+      "description": "Develops skills in managing cardiac arrest and peri-arrest situations, including defibrillation and airway management.",
       "topic": "Resuscitation",
       "hyperlink": "https://www.google.com/",
       "courseType": "Classroom"
@@ -28,6 +88,16 @@
       "name": "Safeguarding Adults Level 2",
       "description": "Builds confidence in recognising signs of abuse and neglect in adults and knowing how to escalate concerns.",
       "topic": "Safeguarding",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C032",
+      "itemType": "Course",
+      "date": "2026-12-09",
+      "name": "Dysphagia Awareness and Safe Swallowing",
+      "description": "Introduces swallowing difficulties, risk signs and strategies to reduce aspiration risk.",
+      "topic": "Clinical Skills",
       "hyperlink": "https://www.google.com/",
       "courseType": "Online"
     },
@@ -52,12 +122,62 @@
       "courseType": "Online"
     },
     {
+      "id": "C033",
+      "itemType": "Course",
+      "date": "2026-12-11",
+      "name": "Prevent Awareness: Safeguarding Against Radicalisation",
+      "description": "Builds understanding of the Prevent duty, warning signs and how to make a referral.",
+      "topic": "Safeguarding",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "V008",
+      "itemType": "Video",
+      "date": "2026-12-11",
+      "name": "Understanding the Mental Capacity Act",
+      "description": "Short scenarios illustrating the five principles of the Mental Capacity Act in everyday practice.",
+      "topic": "Safeguarding",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C015",
+      "itemType": "Course",
+      "date": "2026-12-14",
+      "name": "Safeguarding Children Level 3",
+      "description": "Advanced training for staff who contribute to assessing and planning for children at risk of harm.",
+      "topic": "Safeguarding",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "V018",
+      "itemType": "Video",
+      "date": "2026-12-14",
+      "name": "Safe Use of Bed Rails",
+      "description": "Explains when bed rails help, when they pose a risk, and how to assess and document their use.",
+      "topic": "Patient Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
       "id": "C004",
       "itemType": "Course",
       "date": "2026-12-15",
       "name": "Manual Handling Practical Skills",
       "description": "Practical session on safe moving and handling techniques for patients and equipment to prevent injury.",
       "topic": "Health and Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "C034",
+      "itemType": "Course",
+      "date": "2026-12-16",
+      "name": "Nasogastric Tube Insertion and Checking",
+      "description": "Supervised skills training on safe NG tube placement, position checks and documentation.",
+      "topic": "Clinical Skills",
       "hyperlink": "https://www.google.com/",
       "courseType": "Classroom"
     },
@@ -72,12 +192,72 @@
       "courseType": "Classroom"
     },
     {
+      "id": "Q015",
+      "itemType": "Quality Improvement",
+      "date": "2026-12-17",
+      "name": "Reducing Catheter-Associated Urinary Tract Infections",
+      "description": "Ward-based project introducing daily catheter reviews and removal prompts to reduce infection.",
+      "topic": "Infection Control",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
       "id": "V002",
       "itemType": "Video",
       "date": "2026-12-17",
       "name": "Recognising the Deteriorating Patient",
       "description": "Case-based video showing how to spot early signs of patient deterioration and respond effectively.",
       "topic": "Clinical Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "Q007",
+      "itemType": "Quality Improvement",
+      "date": "2026-12-18",
+      "name": "Improving Hand Hygiene Compliance Through Peer Audit",
+      "description": "Peer-led audit project to measure and improve hand hygiene compliance across inpatient wards.",
+      "topic": "Infection Control",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "V019",
+      "itemType": "Video",
+      "date": "2026-12-22",
+      "name": "Winter Pressures: Looking After Yourself",
+      "description": "Practical advice on staying well, rested and supported during the busiest months of the year.",
+      "topic": "Staff Wellbeing",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C035",
+      "itemType": "Course",
+      "date": "2026-12-23",
+      "name": "Handling Complaints Positively",
+      "description": "Teaches staff how to listen, respond and resolve concerns early to improve patient experience.",
+      "topic": "Patient Experience",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C036",
+      "itemType": "Course",
+      "date": "2027-01-05",
+      "name": "Resilience and Wellbeing at Work",
+      "description": "Explores stress, coping strategies and building personal resilience in demanding roles.",
+      "topic": "Staff Wellbeing",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "V009",
+      "itemType": "Video",
+      "date": "2027-01-05",
+      "name": "Moving and Handling: Common Mistakes to Avoid",
+      "description": "Practical video highlighting frequent manual handling errors and how to correct them.",
+      "topic": "Health and Safety",
       "hyperlink": "https://www.google.com/",
       "courseType": "Online"
     },
@@ -92,12 +272,52 @@
       "courseType": "Online"
     },
     {
+      "id": "V020",
+      "itemType": "Video",
+      "date": "2027-01-08",
+      "name": "Understanding Consent in Practice",
+      "description": "Real-world scenarios showing how to obtain and record valid consent from patients.",
+      "topic": "Patient Rights",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C037",
+      "itemType": "Course",
+      "date": "2027-01-11",
+      "name": "Catheter Care and Management",
+      "description": "Covers insertion, ongoing care, troubleshooting and prevention of catheter-related infection.",
+      "topic": "Clinical Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
       "id": "C005",
       "itemType": "Course",
       "date": "2027-01-12",
       "name": "Information Governance and Data Security Awareness",
       "description": "Explains staff responsibilities for handling patient information securely and in line with data protection law.",
       "topic": "Information Governance",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C016",
+      "itemType": "Course",
+      "date": "2027-01-13",
+      "name": "Venepuncture and Cannulation Skills",
+      "description": "Supervised practical training in safe venepuncture and peripheral cannulation techniques.",
+      "topic": "Clinical Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "Q016",
+      "itemType": "Quality Improvement",
+      "date": "2027-01-13",
+      "name": "Improving Pain Assessment in the Emergency Department",
+      "description": "Project testing simple pain scoring prompts at triage to speed up analgesia.",
+      "topic": "Patient Experience",
       "hyperlink": "https://www.google.com/",
       "courseType": "Online"
     },
@@ -110,6 +330,26 @@
       "topic": "Personal Safety",
       "hyperlink": "https://www.google.com/",
       "courseType": "Classroom"
+    },
+    {
+      "id": "V021",
+      "itemType": "Video",
+      "date": "2027-01-15",
+      "name": "Pressure Area Care: Repositioning Techniques",
+      "description": "Demonstrates safe repositioning methods to protect vulnerable skin and prevent pressure damage.",
+      "topic": "Tissue Viability",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C038",
+      "itemType": "Course",
+      "date": "2027-01-18",
+      "name": "Health Records and Clinical Documentation",
+      "description": "Best practice for accurate, timely and legally robust record keeping in patient notes.",
+      "topic": "Information Governance",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
     },
     {
       "id": "Q003",
@@ -132,12 +372,82 @@
       "courseType": "Classroom"
     },
     {
+      "id": "V010",
+      "itemType": "Video",
+      "date": "2027-01-21",
+      "name": "Effective Handover Using SBAR",
+      "description": "Learn to structure clear, concise clinical handovers using the SBAR communication tool.",
+      "topic": "Clinical Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C039",
+      "itemType": "Course",
+      "date": "2027-01-22",
+      "name": "Paediatric Immediate Life Support (PILS)",
+      "description": "Develops skills to recognise and manage seriously ill children and respond to paediatric cardiac arrest.",
+      "topic": "Resuscitation",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "Q017",
+      "itemType": "Quality Improvement",
+      "date": "2027-01-25",
+      "name": "Strengthening the Surgical Safety Checklist in Theatres",
+      "description": "Observation-led project to improve engagement with checklist steps and reduce avoidable incidents.",
+      "topic": "Patient Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
       "id": "V004",
       "itemType": "Video",
       "date": "2027-01-26",
       "name": "Speaking Up: How to Raise a Concern",
       "description": "Staff stories and practical tips on raising concerns safely and what happens after you speak up.",
       "topic": "Patient Safety Culture",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C017",
+      "itemType": "Course",
+      "date": "2027-01-27",
+      "name": "Mental Health First Aid for Healthcare Staff",
+      "description": "Teaches how to recognise signs of mental ill health and offer initial support and signposting.",
+      "topic": "Mental Health",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "Q008",
+      "itemType": "Quality Improvement",
+      "date": "2027-01-28",
+      "name": "Reducing Delays in Antibiotic Administration for Sepsis",
+      "description": "Project mapping the sepsis pathway to cut the time from recognition to first antibiotic dose.",
+      "topic": "Clinical Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C040",
+      "itemType": "Course",
+      "date": "2027-01-29",
+      "name": "Safeguarding Adults Level 3",
+      "description": "Advanced safeguarding training for staff leading or contributing to complex adult protection cases.",
+      "topic": "Safeguarding",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "V022",
+      "itemType": "Video",
+      "date": "2027-02-01",
+      "name": "Learning Disability Annual Health Checks Explained",
+      "description": "Introduces annual health checks and how teams can make them accessible and meaningful.",
+      "topic": "Equality, Diversity and Inclusion",
       "hyperlink": "https://www.google.com/",
       "courseType": "Online"
     },
@@ -152,6 +462,46 @@
       "courseType": "Online"
     },
     {
+      "id": "C018",
+      "itemType": "Course",
+      "date": "2027-02-03",
+      "name": "Preventing Violence and Aggression",
+      "description": "Covers risk assessment, communication and breakaway techniques to protect staff and patients.",
+      "topic": "Personal Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "V011",
+      "itemType": "Video",
+      "date": "2027-02-04",
+      "name": "Introduction to Dementia-Friendly Care",
+      "description": "Practical tips for communicating with and supporting patients living with dementia.",
+      "topic": "Dementia Care",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C041",
+      "itemType": "Course",
+      "date": "2027-02-05",
+      "name": "Mental Health Act Essentials",
+      "description": "Overview of key sections of the Mental Health Act and the rights of detained patients.",
+      "topic": "Mental Health",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C042",
+      "itemType": "Course",
+      "date": "2027-02-08",
+      "name": "Appraisal Skills for Line Managers",
+      "description": "Covers preparing for, conducting and following up effective appraisal conversations.",
+      "topic": "Leadership and Management",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
       "id": "C009",
       "itemType": "Course",
       "date": "2027-02-09",
@@ -160,6 +510,26 @@
       "topic": "Medicines Safety",
       "hyperlink": "https://www.google.com/",
       "courseType": "Classroom"
+    },
+    {
+      "id": "Q018",
+      "itemType": "Quality Improvement",
+      "date": "2027-02-09",
+      "name": "Improving Nutrition Screening on Admission",
+      "description": "Project aiming to ensure every patient is screened for malnutrition risk within 24 hours of admission.",
+      "topic": "Clinical Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C019",
+      "itemType": "Course",
+      "date": "2027-02-10",
+      "name": "Pressure Ulcer Prevention and Wound Care",
+      "description": "Practical overview of risk assessment, skin inspection, repositioning and basic wound management.",
+      "topic": "Tissue Viability",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
     },
     {
       "id": "Q004",
@@ -172,6 +542,36 @@
       "courseType": "Online"
     },
     {
+      "id": "V023",
+      "itemType": "Video",
+      "date": "2027-02-12",
+      "name": "Safe Storage and Handling of Oxygen Cylinders",
+      "description": "Covers secure storage, transport and safe use of oxygen cylinders on wards and in the community.",
+      "topic": "Health and Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C043",
+      "itemType": "Course",
+      "date": "2027-02-15",
+      "name": "Oxygen Therapy and Safe Prescribing",
+      "description": "Explains oxygen targets, delivery devices, monitoring and prescribing responsibilities.",
+      "topic": "Medicines Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "Q009",
+      "itemType": "Quality Improvement",
+      "date": "2027-02-16",
+      "name": "Improving Patient Handover Between Ward and Community Teams",
+      "description": "Team project testing a standard handover template to improve continuity of care after discharge.",
+      "topic": "Patient Flow",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
       "id": "C010",
       "itemType": "Course",
       "date": "2027-02-17",
@@ -182,12 +582,52 @@
       "courseType": "Online"
     },
     {
+      "id": "V012",
+      "itemType": "Video",
+      "date": "2027-02-18",
+      "name": "Preventing Needlestick and Sharps Injuries",
+      "description": "Explains safe sharps handling, disposal and what to do if an injury occurs.",
+      "topic": "Health and Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C044",
+      "itemType": "Course",
+      "date": "2027-02-19",
+      "name": "Moving and Handling Bariatric Patients",
+      "description": "Practical techniques and equipment use for safely supporting patients with bariatric needs.",
+      "topic": "Health and Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "Q019",
+      "itemType": "Quality Improvement",
+      "date": "2027-02-22",
+      "name": "Reducing Medication Errors at Shift Handover",
+      "description": "Team project redesigning handover steps to reduce omitted and duplicated medication doses.",
+      "topic": "Medicines Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
       "id": "V005",
       "itemType": "Video",
       "date": "2027-02-23",
       "name": "Supporting Colleagues Through Burnout",
       "description": "Expert-led video on spotting signs of burnout and ways to support yourself and your colleagues.",
       "topic": "Staff Wellbeing",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C020",
+      "itemType": "Course",
+      "date": "2027-02-24",
+      "name": "Blood Transfusion Safety",
+      "description": "Covers sample collection, bedside checks, administration and monitoring to ensure safe transfusion practice.",
+      "topic": "Clinical Skills",
       "hyperlink": "https://www.google.com/",
       "courseType": "Online"
     },
@@ -202,6 +642,46 @@
       "courseType": "Classroom"
     },
     {
+      "id": "V024",
+      "itemType": "Video",
+      "date": "2027-02-26",
+      "name": "Recognising the Signs of Modern Slavery",
+      "description": "Helps staff identify potential indicators of modern slavery and know how to report concerns.",
+      "topic": "Safeguarding",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C045",
+      "itemType": "Course",
+      "date": "2027-03-01",
+      "name": "Human Factors and Non-Technical Skills",
+      "description": "Interactive session on communication, situational awareness and decision making under pressure.",
+      "topic": "Patient Safety Culture",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "V013",
+      "itemType": "Video",
+      "date": "2027-03-02",
+      "name": "Having Compassionate Conversations About End of Life",
+      "description": "Guidance from palliative care specialists on sensitive conversations with patients and families.",
+      "topic": "Palliative Care",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C046",
+      "itemType": "Course",
+      "date": "2027-03-03",
+      "name": "Delirium Prevention and Management",
+      "description": "Covers screening tools, preventative care bundles and person-centred management of delirium.",
+      "topic": "Clinical Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
       "id": "C011",
       "itemType": "Course",
       "date": "2027-03-04",
@@ -212,12 +692,62 @@
       "courseType": "Classroom"
     },
     {
+      "id": "C047",
+      "itemType": "Course",
+      "date": "2027-03-08",
+      "name": "Reasonable Adjustments for Disabled Patients and Staff",
+      "description": "Explains legal duties and practical ways to make services and workplaces accessible.",
+      "topic": "Equality, Diversity and Inclusion",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C021",
+      "itemType": "Course",
+      "date": "2027-03-09",
+      "name": "Effective Communication with Patients and Families",
+      "description": "Builds skills in active listening, shared decision making and breaking difficult news.",
+      "topic": "Patient Experience",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "V025",
+      "itemType": "Video",
+      "date": "2027-03-10",
+      "name": "Nutrition and Hydration at the Bedside",
+      "description": "Short video on supporting patients to eat and drink well, including simple screening and support tips.",
+      "topic": "Clinical Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
       "id": "C012",
       "itemType": "Course",
       "date": "2027-03-11",
       "name": "Quality Improvement Fundamentals",
       "description": "Introduces the principles and tools of quality improvement, including how to plan and run a small project.",
       "topic": "Quality Improvement",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C048",
+      "itemType": "Course",
+      "date": "2027-03-12",
+      "name": "Stoma Care Basics",
+      "description": "Introduces stoma types, appliance changes, skin care and supporting patient confidence.",
+      "topic": "Clinical Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "Q020",
+      "itemType": "Quality Improvement",
+      "date": "2027-03-15",
+      "name": "Improving Staff Induction and Onboarding",
+      "description": "Project using staff feedback to redesign induction so new starters feel prepared and supported.",
+      "topic": "Leadership and Management",
       "hyperlink": "https://www.google.com/",
       "courseType": "Online"
     },
@@ -232,12 +762,442 @@
       "courseType": "Online"
     },
     {
+      "id": "C022",
+      "itemType": "Course",
+      "date": "2027-03-17",
+      "name": "Duty of Candour and Being Open",
+      "description": "Explains statutory and professional duties to be open and honest when things go wrong.",
+      "topic": "Patient Safety Culture",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
       "id": "Q006",
       "itemType": "Quality Improvement",
       "date": "2027-03-18",
       "name": "Cutting Theatre Turnaround Times: QI Showcase",
       "description": "Showcase of a multidisciplinary project to reduce theatre turnaround times and improve list efficiency.",
       "topic": "Operational Efficiency",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C049",
+      "itemType": "Course",
+      "date": "2027-03-19",
+      "name": "Managing Challenging Conversations in the Workplace",
+      "description": "Practical models for giving difficult feedback and resolving conflict with colleagues.",
+      "topic": "Leadership and Management",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "V014",
+      "itemType": "Video",
+      "date": "2027-03-23",
+      "name": "Cyber Security: Spotting Phishing Emails",
+      "description": "Learn to recognise common phishing tactics and report suspicious messages quickly.",
+      "topic": "Information Governance",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "V026",
+      "itemType": "Video",
+      "date": "2027-03-24",
+      "name": "Using Interpreters to Support Patient Communication",
+      "description": "Guidance on working effectively with interpreters and translation services in clinical settings.",
+      "topic": "Patient Experience",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C023",
+      "itemType": "Course",
+      "date": "2027-03-25",
+      "name": "Equality Impact Assessment Workshop",
+      "description": "Workshop on completing equality impact assessments for new policies and service changes.",
+      "topic": "Equality, Diversity and Inclusion",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "Q010",
+      "itemType": "Quality Improvement",
+      "date": "2027-03-30",
+      "name": "Reducing Unnecessary Blood Tests on Medical Wards",
+      "description": "Data-driven project to reduce low-value blood tests and improve patient comfort.",
+      "topic": "Operational Efficiency",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C050",
+      "itemType": "Course",
+      "date": "2027-03-31",
+      "name": "Managing Outbreaks and Isolation Precautions",
+      "description": "Covers outbreak recognition, isolation procedures and communication during infection outbreaks.",
+      "topic": "Infection Control",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C024",
+      "itemType": "Course",
+      "date": "2027-04-01",
+      "name": "Diabetes Awareness for Ward Staff",
+      "description": "Covers hypoglycaemia, insulin safety and glucose monitoring for patients with diabetes on general wards.",
+      "topic": "Clinical Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C051",
+      "itemType": "Course",
+      "date": "2027-04-02",
+      "name": "Dementia Awareness Tier 2",
+      "description": "Builds practical skills for caring for people with dementia in hospital and community settings.",
+      "topic": "Dementia Care",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "V015",
+      "itemType": "Video",
+      "date": "2027-04-06",
+      "name": "Introduction to Antimicrobial Stewardship",
+      "description": "Short explainer on why responsible antibiotic use matters and your part in reducing resistance.",
+      "topic": "Medicines Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C052",
+      "itemType": "Course",
+      "date": "2027-04-07",
+      "name": "Data Protection Impact Assessments Explained",
+      "description": "Teaches when and how to complete a DPIA for new systems, projects and data sharing.",
+      "topic": "Information Governance",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "V027",
+      "itemType": "Video",
+      "date": "2027-04-08",
+      "name": "Introduction to Human Factors in Healthcare",
+      "description": "Explains how teamwork, communication and environment influence safety and performance.",
+      "topic": "Patient Safety Culture",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C053",
+      "itemType": "Course",
+      "date": "2027-04-09",
+      "name": "End of Life Care Essentials",
+      "description": "Covers recognising the dying phase, symptom control and supporting families with compassion.",
+      "topic": "Palliative Care",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "Q021",
+      "itemType": "Quality Improvement",
+      "date": "2027-04-12",
+      "name": "Reducing Did Not Attend Rates in Community Clinics",
+      "description": "Trial of text prompts and flexible booking to reduce missed community clinic appointments.",
+      "topic": "Operational Efficiency",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C025",
+      "itemType": "Course",
+      "date": "2027-04-13",
+      "name": "Coaching Skills for Managers",
+      "description": "Introduces coaching models and techniques to support staff development and performance.",
+      "topic": "Leadership and Management",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "C054",
+      "itemType": "Course",
+      "date": "2027-04-14",
+      "name": "Medical Gases Safety",
+      "description": "Overview of the safe storage, handling and use of medical gases and associated equipment.",
+      "topic": "Health and Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "Q011",
+      "itemType": "Quality Improvement",
+      "date": "2027-04-15",
+      "name": "Embedding Patient Feedback in Ward Meetings",
+      "description": "Project piloting simple ways to bring patient feedback into daily team huddles and improvement plans.",
+      "topic": "Patient Experience",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "C055",
+      "itemType": "Course",
+      "date": "2027-04-16",
+      "name": "Introduction to Project Management in the NHS",
+      "description": "Introduces project planning, risk management and stakeholder engagement for service changes.",
+      "topic": "Leadership and Management",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "V016",
+      "itemType": "Video",
+      "date": "2027-04-20",
+      "name": "Mindfulness Techniques for Busy Shifts",
+      "description": "Quick, practical mindfulness exercises that can be used during a hectic working day.",
+      "topic": "Staff Wellbeing",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C056",
+      "itemType": "Course",
+      "date": "2027-04-21",
+      "name": "Recognising and Managing Acute Kidney Injury",
+      "description": "Explains risk factors, early detection and care bundles for acute kidney injury.",
+      "topic": "Clinical Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C026",
+      "itemType": "Course",
+      "date": "2027-04-22",
+      "name": "Falls Prevention and Post-Fall Management",
+      "description": "Covers risk factors, preventative strategies and safe assessment and recovery after a patient falls.",
+      "topic": "Patient Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "V028",
+      "itemType": "Video",
+      "date": "2027-04-27",
+      "name": "Safe Discharge: The Patient Perspective",
+      "description": "Patients share their experiences of leaving hospital and what makes discharge feel safe and supported.",
+      "topic": "Patient Flow",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C057",
+      "itemType": "Course",
+      "date": "2027-04-28",
+      "name": "Anaphylaxis Recognition and Emergency Response",
+      "description": "Hands-on training in recognising anaphylaxis and administering emergency treatment promptly.",
+      "topic": "Resuscitation",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "Q022",
+      "itemType": "Quality Improvement",
+      "date": "2027-04-29",
+      "name": "Improving Hydration on Elderly Care Wards",
+      "description": "Project testing drinks rounds and visual cues to improve fluid intake for older patients.",
+      "topic": "Patient Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "C027",
+      "itemType": "Course",
+      "date": "2027-05-05",
+      "name": "Moving and Handling Update (Online Theory)",
+      "description": "Annual theory refresher on legislation, risk assessment and safe handling principles.",
+      "topic": "Health and Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C058",
+      "itemType": "Course",
+      "date": "2027-05-06",
+      "name": "Cultural Competence in Patient Care",
+      "description": "Explores how culture, belief and language shape care and how to respond respectfully.",
+      "topic": "Equality, Diversity and Inclusion",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "V029",
+      "itemType": "Video",
+      "date": "2027-05-11",
+      "name": "Carbon Reduction in Healthcare: Small Changes, Big Impact",
+      "description": "Everyday actions that help reduce the environmental footprint of clinical and non-clinical work.",
+      "topic": "Sustainability",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "Q012",
+      "itemType": "Quality Improvement",
+      "date": "2027-05-12",
+      "name": "Reducing Delayed Discharges: Understanding the Barriers",
+      "description": "Multidisciplinary project identifying and addressing the main causes of delayed discharges.",
+      "topic": "Patient Flow",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "C059",
+      "itemType": "Course",
+      "date": "2027-05-13",
+      "name": "Safe Insulin Administration",
+      "description": "Covers insulin types, dose calculation, administration technique and error prevention.",
+      "topic": "Medicines Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C028",
+      "itemType": "Course",
+      "date": "2027-05-18",
+      "name": "Recognising and Responding to Domestic Abuse",
+      "description": "Helps staff identify signs of domestic abuse and follow safe routes for support and referral.",
+      "topic": "Safeguarding",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "Q023",
+      "itemType": "Quality Improvement",
+      "date": "2027-05-19",
+      "name": "Reducing Paper Waste Across Outpatient Departments",
+      "description": "Showcase of a project moving letters and forms to digital to cut paper use and costs.",
+      "topic": "Sustainability",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C060",
+      "itemType": "Course",
+      "date": "2027-05-20",
+      "name": "Introduction to Digital Health Records",
+      "description": "Orientation to electronic patient records, navigation, security and good practice.",
+      "topic": "Digital Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C061",
+      "itemType": "Course",
+      "date": "2027-05-25",
+      "name": "Lone Working and Personal Safety",
+      "description": "Teaches risk assessment, check-in procedures and safe practice for staff working alone.",
+      "topic": "Personal Safety",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "Q024",
+      "itemType": "Quality Improvement",
+      "date": "2027-05-26",
+      "name": "Improving Sepsis Screening in Maternity Services",
+      "description": "Project embedding sepsis screening prompts into maternity assessment and handover routines.",
+      "topic": "Clinical Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "C062",
+      "itemType": "Course",
+      "date": "2027-06-01",
+      "name": "Stroke Recognition and Acute Care",
+      "description": "Covers rapid stroke recognition, time-critical pathways and early supportive care.",
+      "topic": "Clinical Skills",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "C029",
+      "itemType": "Course",
+      "date": "2027-06-02",
+      "name": "Advanced Life Support (ALS) Provider Course",
+      "description": "Intensive two-day course on advanced resuscitation, team leadership and post-resuscitation care.",
+      "topic": "Resuscitation",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "Q025",
+      "itemType": "Quality Improvement",
+      "date": "2027-06-03",
+      "name": "Speeding Up Radiology Report Turnaround",
+      "description": "Project mapping the reporting pathway to reduce delays between scan and final report.",
+      "topic": "Operational Efficiency",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "V030",
+      "itemType": "Video",
+      "date": "2027-06-08",
+      "name": "Returning to Work After Leave: Tips and Support",
+      "description": "Advice and staff stories on settling back in after parental, sick or extended leave.",
+      "topic": "Staff Wellbeing",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C063",
+      "itemType": "Course",
+      "date": "2027-06-09",
+      "name": "Sustainability in Healthcare Practice",
+      "description": "Introduces sustainable clinical practice, waste reduction and low-carbon care pathways.",
+      "topic": "Sustainability",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "Q013",
+      "itemType": "Quality Improvement",
+      "date": "2027-06-10",
+      "name": "Staff Wellbeing Hubs: A QI Evaluation",
+      "description": "Showcase and evaluation of rest-area improvements and their impact on staff morale and retention.",
+      "topic": "Staff Wellbeing",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Online"
+    },
+    {
+      "id": "C064",
+      "itemType": "Course",
+      "date": "2027-06-11",
+      "name": "Preceptorship Programme for Newly Qualified Staff",
+      "description": "Structured support programme to build confidence, competence and professional resilience in the first year.",
+      "topic": "Professional Development",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "Q026",
+      "itemType": "Quality Improvement",
+      "date": "2027-06-14",
+      "name": "Improving Staff Retention: Listening Events and Action Plans",
+      "description": "Team project turning staff listening events into visible, trackable improvement actions.",
+      "topic": "Staff Wellbeing",
+      "hyperlink": "https://www.google.com/",
+      "courseType": "Classroom"
+    },
+    {
+      "id": "C030",
+      "itemType": "Course",
+      "date": "2027-06-15",
+      "name": "Time Management and Prioritisation in Clinical Roles",
+      "description": "Practical strategies for managing workload, prioritising tasks and reducing stress.",
+      "topic": "Staff Wellbeing",
       "hyperlink": "https://www.google.com/",
       "courseType": "Online"
     }

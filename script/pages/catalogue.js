@@ -9,8 +9,11 @@
   const courseCalendar = document.getElementById("course-calendar");
   const calendarMessage = document.getElementById("calendar-message");
   const courseCount = document.getElementById("course-count");
+  const cataloguePagination = document.getElementById("catalogue-pagination");
+  const itemsPerPage = 10;
   let courses = [];
   let calendar = null;
+  let currentPage = 1;
 
   if (
     (!courseCalendar &&
@@ -30,10 +33,10 @@
   loadCourses();
 
   if (filterForm) {
-    filterForm.addEventListener("input", renderCourses);
-    filterForm.addEventListener("change", renderCourses);
+    filterForm.addEventListener("input", () => renderCourses(true));
+    filterForm.addEventListener("change", () => renderCourses(true));
     filterForm.addEventListener("reset", () => {
-      window.setTimeout(renderCourses, 0);
+      window.setTimeout(() => renderCourses(true), 0);
     });
   }
 
@@ -48,6 +51,8 @@
           initialView: "dayGridMonth",
           height: "auto",
           dayMaxEvents: true,
+          eventBorderColor: "#005EB8",
+          eventBackgroundColor: "#005EB8",
           eventClick(info) {
             if (!info.event.url) {
               return;
@@ -158,7 +163,11 @@
     topicOptions.replaceChildren(fragment);
   }
 
-  function renderCourses() {
+  function renderCourses(resetPage = false) {
+    if (resetPage) {
+      currentPage = 1;
+    }
+
     const query = nameInput?.value.trim().toLocaleLowerCase() || "";
     const selectedTopics = new Set(
       [...(topicOptions?.querySelectorAll('input[name="topic"]:checked') || [])].map(
@@ -171,6 +180,10 @@
 
     if (dateFrom && dateTo && dateFrom > dateTo) {
       courseCount.textContent = "";
+      if (cataloguePagination) {
+        cataloguePagination.hidden = true;
+        cataloguePagination.replaceChildren();
+      }
       if (courseCalendar) {
         if (calendar) {
           calendar.removeAllEvents();
@@ -182,6 +195,10 @@
       courseList.replaceChildren(
         createMessage("The start date must be on or before the end date.", "catalogue-empty"),
       );
+      if (cataloguePagination) {
+        cataloguePagination.hidden = true;
+        cataloguePagination.replaceChildren();
+      }
       return;
     }
 
@@ -194,11 +211,8 @@
         (!dateTo || course.date <= dateTo),
     );
 
-    courseCount.textContent = courseCalendar
-      ? `Showing ${visibleCourses.length} of ${courses.length} learning items`
-      : `Showing ${visibleCourses.length} of ${courses.length} courses`;
-
     if (courseCalendar) {
+      courseCount.textContent = `Showing ${visibleCourses.length} of ${courses.length} learning items`;
       calendarMessage.textContent =
         visibleCourses.length === 0
           ? "No learning items match your filters. Try changing or clearing them."
@@ -219,15 +233,74 @@
     }
 
     if (visibleCourses.length === 0) {
+      courseCount.textContent = "Showing 0 courses";
+      if (cataloguePagination) {
+        cataloguePagination.hidden = true;
+        cataloguePagination.replaceChildren();
+      }
       courseList.replaceChildren(
         createMessage("No courses match your filters. Try changing or clearing them.", "catalogue-empty"),
       );
       return;
     }
 
+    const totalPages = Math.ceil(visibleCourses.length / itemsPerPage);
+    currentPage = Math.min(currentPage, totalPages);
+    const startIndex = (currentPage - 1) * itemsPerPage;
+    const endIndex = Math.min(startIndex + itemsPerPage, visibleCourses.length);
+    const pageCourses = visibleCourses.slice(startIndex, endIndex);
+
+    courseCount.textContent =
+      `Showing ${startIndex + 1}-${endIndex} of ${visibleCourses.length} courses`;
+
     const fragment = document.createDocumentFragment();
-    visibleCourses.forEach((course) => fragment.append(renderCourse(course)));
+    pageCourses.forEach((course) => fragment.append(renderCourse(course)));
     courseList.replaceChildren(fragment);
+    renderPagination(totalPages);
+  }
+
+  function renderPagination(totalPages) {
+    if (!cataloguePagination) {
+      return;
+    }
+
+    cataloguePagination.replaceChildren();
+    cataloguePagination.hidden = totalPages <= 1;
+    if (totalPages <= 1) {
+      return;
+    }
+
+    const fragment = document.createDocumentFragment();
+    fragment.append(
+      createPaginationButton("Previous", currentPage - 1, currentPage === 1),
+    );
+
+    for (let page = 1; page <= totalPages; page += 1) {
+      fragment.append(createPaginationButton(String(page), page, false, page === currentPage));
+    }
+
+    fragment.append(
+      createPaginationButton("Next", currentPage + 1, currentPage === totalPages),
+    );
+    cataloguePagination.replaceChildren(fragment);
+  }
+
+  function createPaginationButton(label, targetPage, disabled, isCurrent = false) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "catalogue-pagination__button";
+    button.textContent = label;
+    button.disabled = disabled;
+    if (isCurrent) {
+      button.classList.add("catalogue-pagination__button--current");
+      button.setAttribute("aria-current", "page");
+    }
+    button.addEventListener("click", () => {
+      currentPage = targetPage;
+      renderCourses();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    return button;
   }
 
   function renderCourse(course) {

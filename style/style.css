@@ -111,6 +111,10 @@ a:hover {
   list-style: none;
 }
 
+.primary-nav__list > li {
+  position: relative;
+}
+
 .primary-nav a {
   color: #fff;
   text-decoration: none;
@@ -118,11 +122,65 @@ a:hover {
   font-weight: 700;
 }
 
+.primary-nav__item--dropdown > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.primary-nav__dropdown-indicator {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.primary-nav__dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 20;
+  display: none;
+  min-width: 200px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: #f5f7f8;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, .2);
+}
+
+.primary-nav__dropdown a {
+  display: block;
+  padding: 10px 14px;
+  color: var(--deep-blue);
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.primary-nav__dropdown a:hover,
+.primary-nav__dropdown a:focus-visible {
+  background: var(--line);
+}
+
+.primary-nav__dropdown a[aria-current="page"] {
+  padding: 10px 14px;
+  border-bottom: 0;
+  background: var(--line);
+}
+
+.primary-nav__item--dropdown:hover > .primary-nav__dropdown,
+.primary-nav__item--dropdown:focus-within > .primary-nav__dropdown {
+  display: block;
+}
+
 .primary-nav a:hover {
   text-decoration: underline;
 }
 
-.primary-nav a[aria-current="page"] {
+.primary-nav__list > li > a[aria-current="page"] {
   border-bottom: 4px solid #fff;
   padding: 13px 0 10px;
 }
@@ -347,6 +405,48 @@ a:hover {
   align-self: flex-start;
 }
 
+.catalogue-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.catalogue-pagination[hidden] {
+  display: none;
+}
+
+.catalogue-pagination__button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 2px solid var(--trust-blue);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--trust-blue);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.catalogue-pagination__button:hover:not(:disabled),
+.catalogue-pagination__button:focus-visible {
+  background: var(--pale-blue);
+}
+
+.catalogue-pagination__button--current {
+  background: var(--trust-blue);
+  color: #fff;
+}
+
+.catalogue-pagination__button:disabled {
+  border-color: var(--line);
+  color: var(--muted);
+  cursor: not-allowed;
+  opacity: .65;
+}
+
 .catalogue-empty,
 .catalogue-error {
   padding: 18px;
@@ -432,8 +532,8 @@ a:hover {
 }
 
 .course-calendar .fc .fc-button-primary {
-  border-color: var(--trust-blue);
-  background: var(--trust-blue);
+  border-color: #005EB8;
+  background: #005EB8;
 }
 
 .course-calendar .fc .fc-button-primary:hover {
@@ -442,8 +542,8 @@ a:hover {
 }
 
 .course-calendar .fc .fc-button-primary:disabled {
-  border-color: var(--trust-blue);
-  background: var(--trust-blue);
+  border-color: #005EB8;
+  background: #005EB8;
   opacity: .65;
 }
 
@@ -454,8 +554,8 @@ a:hover {
 }
 
 .course-calendar .fc .fc-daygrid-event {
-  border-color: var(--trust-blue);
-  background: var(--trust-blue);
+  border-color: #005EB8;
+  background: #005EB8;
   cursor: pointer;
 }
 
@@ -612,6 +712,11 @@ a:hover {
 
 .home-primary .course-grid {
   column-gap: 32px;
+}
+
+.home-primary .course-grid--two .course-card__link.nhsuk-button {
+  align-self: stretch;
+  text-align: center;
 }
 
 .course-card {
@@ -1419,8 +1524,18 @@ a:hover {
 }
 
 .deadline {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
   background: #fff;
   border-left: 5px solid #E60C96;
+}
+
+.deadline h2,
+.deadline > .text-link,
+.deadline > .upcoming-pagination {
+  flex: 0 0 auto;
 }
 
 .deadline .learning-item {
@@ -1432,7 +1547,47 @@ a:hover {
 }
 
 #upcomingList {
+  flex: 1 1 0;
+  min-height: 0;
   margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.upcoming-pagination {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.upcoming-pagination[hidden] {
+  display: none;
+}
+
+.upcoming-pagination__button {
+  display: inline-flex;
+  width: 32px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--muted);
+  font: inherit;
+  cursor: pointer;
+}
+
+.upcoming-pagination__button:hover:not(:disabled),
+.upcoming-pagination__button:focus-visible {
+  background: #f5f7f8;
+  color: var(--deep-blue);
+}
+
+.upcoming-pagination__button:disabled {
+  cursor: not-allowed;
+  opacity: .4;
 }
 
 .help-strip {
@@ -1513,8 +1668,8 @@ a:hover {
 
   .primary-nav__list {
     gap: 22px;
-    overflow-x: auto;
-    white-space: nowrap;
+    flex-wrap: wrap;
+    white-space: normal;
   }
 
   .hero__inner {
@@ -1549,6 +1704,16 @@ a:hover {
 
   .home-layout {
     grid-template-columns: 1fr;
+  }
+
+  .deadline {
+    display: block;
+    overflow: visible;
+  }
+
+  #upcomingList {
+    min-height: auto;
+    overflow: visible;
   }
 
   .catalogue-layout {

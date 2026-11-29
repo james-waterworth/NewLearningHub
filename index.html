@@ -82,9 +82,9 @@
               </a>
             </article>
             <article class="course-card course-card--purple">
-              <h3><a href="calendar.html">Course calendar</a></h3>
+              <h3><a href="catalogue.html">Course Catalogue</a></h3>
               <p>View upcoming courses and dates.</p>
-              <a class="course-card__link nhsuk-button nhsuk-button--green" href="calendar.html">Browse the course calendar</a>
+              <a class="course-card__link nhsuk-button nhsuk-button--green" href="catalogue.html">Browse courses</a>
             </article>
           </div>
         </section>
@@ -174,7 +174,25 @@
       <aside class="panel deadline" aria-labelledby="upcoming-title">
         <h2 id="upcoming-title">Upcoming Learning Half Day Courses</h2>
         <div id="upcomingList"></div>
-        <a class="text-link" href="catalogue.html">View full calendar</a>
+        <nav class="upcoming-pagination" id="upcoming-pagination" aria-label="Upcoming courses" hidden>
+          <button
+            class="upcoming-pagination__button"
+            id="upcoming-previous"
+            type="button"
+            aria-label="Previous courses"
+            disabled
+          >
+            <span aria-hidden="true">&larr;</span>
+          </button>
+          <button
+            class="upcoming-pagination__button"
+            id="upcoming-next"
+            type="button"
+            aria-label="Next courses"
+          >
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+        </nav>
       </aside>
     </div>
   </main>
