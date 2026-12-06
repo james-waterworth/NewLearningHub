@@ -83,6 +83,9 @@
       }
 
       renderItemTypeOptions();
+      if (itemTypeInput) {
+        itemTypeInput.value = new URLSearchParams(window.location.search).get("itemType") || "";
+      }
       if (topicOptions) {
         renderTopicOptions();
       }
@@ -305,6 +308,7 @@
 
   function renderCourse(course) {
     const article = document.createElement("article");
+    const typeBadge = document.createElement("span");
     const meta = document.createElement("p");
     const heading = document.createElement("h3");
     const description = document.createElement("p");
@@ -320,6 +324,8 @@
     if (course.itemType === "Quality Improvement") {
       article.classList.add("course-card--quality-improvement");
     }
+    typeBadge.className = "course-card__type-badge";
+    typeBadge.textContent = course.itemType;
     meta.className = "course-card__meta";
     meta.textContent = `${formatDate(course.date)} · ${course.topic} · ${course.courseType}`;
     heading.textContent = course.name;
@@ -332,7 +338,7 @@
     link.rel = "noopener noreferrer";
     link.append("View course ", createArrow());
 
-    article.append(meta, heading, description, link);
+    article.append(typeBadge, meta, heading, description, link);
     return article;
   }
 
