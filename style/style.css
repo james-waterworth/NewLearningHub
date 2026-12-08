@@ -760,6 +760,39 @@ a:hover {
   margin-bottom: 8px;
 }
 
+.course-card__type-badge {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  margin-bottom: 8px;
+  padding: 4px 10px;
+  border: 1px solid var(--trust-blue);
+  border-radius: 999px;
+  background: var(--pale-blue);
+  color: var(--deep-blue);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.course-card--video .course-card__type-badge {
+  border-color: #c68a12;
+  background: #fff2d6;
+  color: #704000;
+}
+
+.course-card--course .course-card__type-badge {
+  border-color: #05a2c0;
+  background: #e4f7fa;
+  color: #00556a;
+}
+
+.course-card--quality-improvement .course-card__type-badge {
+  border-color: #6f42c1;
+  background: #f0eafa;
+  color: #4c288b;
+}
+
 .course-card h3 {
   margin-bottom: 9px;
   font-size: 22px;
