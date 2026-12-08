@@ -65,11 +65,12 @@ a:hover {
 }
 
 .rdash-logo {
-  height: 150px;
+  height: 84px;
   width: auto;
   display: block;
   background: transparent;
   object-fit: contain;
+  margin-bottom: 10px;
 }
 
 .trust-header__logo {
@@ -77,6 +78,7 @@ a:hover {
   width: auto;
   height: 84px;
   object-fit: contain;
+  margin-bottom: 10px;
 }
 
 .trust-brand__name {

@@ -9,7 +9,7 @@
     <header class="trust-header">
       <div class="new-page-container trust-header__inner">
         <a class="trust-brand" href="index.html" aria-label="RDaSH Learning Hub home">
-          <img class="rdash-logo" src="Assets/learning_hub_logo.svg" alt="Rotherham Doncaster and South Humber NHS Foundation Trust Logo">
+          <img class="rdash-logo" src="Assets/RDaSH-Learning-Hub-icon.png" alt="Rotherham Doncaster and South Humber NHS Foundation Trust Logo">
         </a>
         <img
           class="trust-header__logo"
