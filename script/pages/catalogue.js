@@ -308,7 +308,7 @@
 
   function renderCourse(course) {
     const article = document.createElement("article");
-    const typeBadge = document.createElement("span");
+    const typeTag = document.createElement("strong");
     const meta = document.createElement("p");
     const heading = document.createElement("h3");
     const description = document.createElement("p");
@@ -324,8 +324,13 @@
     if (course.itemType === "Quality Improvement") {
       article.classList.add("course-card--quality-improvement");
     }
-    typeBadge.className = "course-card__type-badge";
-    typeBadge.textContent = course.itemType;
+    typeTag.className = "nhsuk-tag";
+    if (course.itemType === "Course") {
+      typeTag.classList.add("nhsuk-tag--blue");
+    } else if (course.itemType === "Quality Improvement") {
+      typeTag.classList.add("nhsuk-tag--purple");
+    }
+    typeTag.textContent = course.itemType;
     meta.className = "course-card__meta";
     meta.textContent = `${formatDate(course.date)} · ${course.topic} · ${course.courseType}`;
     heading.textContent = course.name;
@@ -338,7 +343,7 @@
     link.rel = "noopener noreferrer";
     link.append("View course ", createArrow());
 
-    article.append(typeBadge, meta, heading, description, link);
+    article.append(typeTag, meta, heading, description, link);
     return article;
   }
 
