@@ -765,12 +765,23 @@ a:hover {
   margin-bottom: 8px;
   padding: 3px 6px;
   font-size: 13px;
+  font-weight: 700;
+  border: 0;
+}
+
+.catalogue-course.course-card--course > .nhsuk-tag {
+  background-color: #00758a;
+  color: #fff;
+}
+
+.catalogue-course.course-card--quality-improvement > .nhsuk-tag {
+  background-color: #6f42c1;
+  color: #fff;
 }
 
 .catalogue-course.course-card--video > .nhsuk-tag {
-  border-color: #c68a12;
-  background-color: #fff2d6;
-  color: #704000;
+  background-color: #936500;
+  color: #fff;
 }
 
 .course-card h3 {

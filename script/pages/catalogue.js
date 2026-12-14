@@ -325,11 +325,6 @@
       article.classList.add("course-card--quality-improvement");
     }
     typeTag.className = "nhsuk-tag";
-    if (course.itemType === "Course") {
-      typeTag.classList.add("nhsuk-tag--blue");
-    } else if (course.itemType === "Quality Improvement") {
-      typeTag.classList.add("nhsuk-tag--purple");
-    }
     typeTag.textContent = course.itemType;
     meta.className = "course-card__meta";
     meta.textContent = `${formatDate(course.date)} · ${course.topic} · ${course.courseType}`;
